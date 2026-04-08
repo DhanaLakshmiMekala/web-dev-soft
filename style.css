@@ -1,0 +1,536 @@
+* {
+   margin:0;
+   padding:0;
+   box-sizing:border-box; 
+   font-family:'Times New Roman', Times, serif
+}
+.container-1 {
+    color:rgb(217, 196, 235);
+    width:100%;
+    height:auto;
+    background-color: rgb(74, 3, 92);
+    
+    
+}
+.header-1 {
+    height:50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between ;
+    margin-bottom: 80px;
+    box-shadow: 5px 5px 25px whitesmoke;
+}
+.container-1 .header-1  h4 {
+    padding-left:40px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:20px;
+}   
+.container-1 .header-1 .ri-menu-2-line {
+    padding-right: 20px;
+    font-size:20px;    
+} 
+.container-1 .hero-section-1 {
+    padding:0 60px;
+
+    display:flex;
+    gap:20px;
+    /*align-items:center;
+    justify-content:end;
+    gap:90px;*/
+    
+}
+.container-1 .hero-section-1 .left-1 h2 {
+    font-size:35px;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom:20px;
+
+}
+.container-1 .hero-section-1 .left-1 p {
+    line-height: 1.5em;
+}
+.container-1 .hero-section-1 .left-1 h4 {
+    margin-top:20px;
+    margin-bottom:40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container-1 .hero-section-1 .left-1 button {
+    padding:10px 50px;
+    border-radius: 30px;
+    font-size: medium;
+    background-color: rgb(21, 140, 214);
+    color:white;
+    font-weight: bold;
+    border:none;
+    margin-bottom:50px;
+}
+.container-1 .hero-section-1 .right-1 img {
+    width:700px;
+    height:400px;
+    margin-bottom: 10px;
+    margin-top:-30px;
+}
+.container-2 {
+    width:100%;
+    height:auto;
+    /*background-color: coral;*/
+}
+.container-2 .header-2 h2 {
+    text-align:center;
+    padding-top:20px;
+    padding-bottom:10px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.container-2 .header-2 p {
+    text-align:center;
+    padding-bottom:30px;
+    padding-left:200px;
+    padding-right:200px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-2 .hero-section-2 {
+    display:flex;
+    justify-content: start;
+
+    /*background-color: aqua;*/
+}
+
+.container-2 .hero-section-2 .left-2,
+.container-2 .hero-section-2 .right-2 {
+    flex:1;
+    overflow: hidden;
+    
+    
+}
+.container-2 .hero-section-2 .left-2 img {
+    width:100%;
+    height:400px;
+    margin-left:25px;
+    margin-right:0px;
+    
+}
+.container-2 .hero-section-2 .right-2 {
+   /* background-color: blue;*/
+    margin-right:20px;
+    margin-left: 25px;
+    height:400px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap:10px;
+}
+
+/* box-1 */
+.container-2 .hero-section-2 .right-2 .box-1 {
+    background-color: blueviolet;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+.container-2 .hero-section-2 .right-2 .box-1 .ri-code-box-line {
+    
+    font-size:30px;
+    color: white; 
+}
+
+
+/* box-2 */
+.container-2 .hero-section-2 .right-2 .box-2 {
+    background-color: rgb(55, 193, 55);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.container-2 .hero-section-2 .right-2 .box-2 .ri-briefcase-line {
+    font-size:30px;
+    color: aliceblue;
+
+}
+
+
+/* box-3 */
+.container-2 .hero-section-2 .right-2 .box-3 {
+    background-color: violet;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.container-2 .hero-section-2 .right-2 .box-3 .ri-layout-2-line {
+    font-size:30px;
+    color: aliceblue;
+    
+
+}
+/* box-4 */
+.container-2 .hero-section-2 .right-2 .box-4 {
+    background-color: pink;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.container-2 .hero-section-2 .right-2 .box-4 .ri-device-line {
+    font-size:30px;
+    color: aliceblue;
+
+}
+
+.container-2 .text-c-2-last {
+    text-align: center;
+    margin-bottom:40px;
+}
+.container-3 .con-3-hero-section {
+    background-color: rgb(74, 3, 92);
+    display:flex;
+    align-items: start;
+    justify-content: center;
+    
+    
+}
+
+
+.container-3 .con-3-hero-section .left-3 {
+    margin-left:50px;
+    margin-bottom: 50px;
+    
+}
+.container-3 .con-3-hero-section .left-3 h1 {
+    /* background-color: rgb(20, 191, 191); */
+    padding-top:40px;
+    color:rgb(227, 213, 237);
+}
+.container-3 .con-3-hero-section .left-3 h6 {
+    /* background-color: rgb(20, 191, 191); */
+   
+    color:rgb(205, 185, 228);
+}
+.container-3 .con-3-hero-section .left-3 img {
+    height:300px;
+    width:500px;
+}
+.container-3 .con-3-hero-section .right-3 {
+    margin-left:50px;
+    margin-top: 40px;
+    color:rgb(204, 189, 222);
+    margin-right:90px;
+}
+.container-3 .con-3-hero-section .right-3 .right-3-1 h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-3 .con-3-hero-section .right-3 .right-3-1 p {
+    padding-top: 10px;
+    padding-left:40px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container-3 .right-3 .right-3-2 h2 {
+    padding-top:30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-3 .right-3 .right-3-2 p {
+    padding-top: 10px;
+    padding-left:40px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.copy-right {
+    background-color: black;
+    color : white;
+    text-align: center;
+    height:60px;
+}
+.copy-right  p {
+    padding:20px 0;
+}
+
+@media screen and (max-width:400px) {
+html,body {
+    width:100%;
+    overflow-x:hidden;
+}
+* {
+    margin-left:0;
+}
+.container-1 {
+    color:rgb(217, 196, 235);
+    width:100%;
+    
+    min-height: 100vh;
+    background-color: rgb(74, 3, 92);   
+}
+.header-1 {
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.container-1 .header-1  h4 {
+    padding-left:0px;
+    font-family:serif;
+    font-size:10px;
+} 
+.container-1 .header-1 .ri-menu-2-line {
+    margin-left:0;
+    font-size:20px;    
+} 
+.container-1 .hero-section-1 {
+    margin-top:-90px;
+    display:flex;
+    flex-direction: column;
+    margin-left:10px;
+   
+}
+.container-1 .hero-section-1 .left-1 {
+    width:100%;
+    height:50%;
+}
+.container-1 .hero-section-1 .left-1 h2 {
+    font-size:10px;
+    font-weight:bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom:10px;
+    padding-top: 10px;
+
+
+}
+.container-1 .hero-section-1 .left-1 p {
+    line-height: 1.2em;
+}
+.container-1 .hero-section-1 .left-1 h4 {
+    margin-top:10px;
+    margin-bottom:10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+.container-1 .hero-section-1 .left-1 button {
+    padding:5px 25px;
+    border-radius: 30px;
+    font-size: 10px;
+    background-color: rgb(21, 140, 214);
+    color:white;
+    font-weight: bold;
+    border:none;
+    margin-bottom:50px;
+}
+
+
+.container-1 .hero-section-1 .right-1 img {
+    width:100%;
+    height:250px; 
+    border-radius: 20px;
+    border-color: blanchedalmond;
+    
+}
+.container-2 {
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    height:auto;
+}
+.container-2 .header-2 h2 {
+    text-align:center;
+    padding-top:10px;
+    padding-bottom:5px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.container-2 .header-2 p {
+    text-align:center;
+    font-size: 15px;
+    padding-bottom:10px;
+    padding-left:10px;
+    padding-right:10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-2 .hero-section-2 {
+    display:flex;
+    flex-direction: column;
+    justify-content: start;
+
+    /*background-color: aqua;*/
+}
+.container-2 .hero-section-2 .left-2 img {
+    width:100%;
+    height:200px;
+    margin-left:0;
+    margin-right:0px;
+    padding-right: 10px;
+    
+    
+}
+.container-2 .hero-section-2 .right-2 {
+   /* background-color: blue;*/
+    margin-right:px;
+    margin-left: 10px;
+    height:400px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    /* grid-template-rows: 1fr 1fr; */
+    gap:10px;
+    width:100%;
+    /* height:50%; */
+    padding-right:20px;
+   
+}
+.container-2 .hero-section-2 .right-2 .box-1 {
+    background-color: blueviolet;
+}
+.container-2 .hero-section-2 .right-2 .box-1 .ri-code-box-line {
+    /* ikkada oka saari green color remove chey  then u can understand  how it(js icon) align to center*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    height:100px;
+    font-size:40px;
+    color: white;
+}
+.container-2 .hero-section-2 .right-2 .box-1 h3 {
+    
+    margin-top:-30px;
+    text-align: center;
+    
+}
+.container-2 .hero-section-2 .right-2 .box-2 {
+    background-color: rgb(55, 193, 55);
+}
+.container-2 .hero-section-2 .right-2 .box-2 .ri-briefcase-line {
+    /* ikkada oka saari green color remove chey  then u can understand  how it(js icon) align to center*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    height:100px;
+    font-size:40px;
+    color: aliceblue;
+
+}
+
+.container-2 .hero-section-2 .right-2 .box-2 h3 {
+    
+    margin-top:-30px;
+    text-align: center;
+    
+}
+.container-2 .hero-section-2 .right-2 .box-3 {
+    background-color: violet;
+}
+.container-2 .hero-section-2 .right-2 .box-3 .ri-layout-2-line {
+    /* ikkada oka saari green color remove chey  then u can understand  how it(js icon) align to center*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    height:100px;
+    font-size:40px;
+    color: aliceblue;
+    
+
+}
+
+.container-2 .hero-section-2 .right-2 .box-3 h3 {
+    
+    margin-top:-30px;
+    text-align: center;
+    
+}
+.container-2 .hero-section-2 .right-2 .box-4 {
+    background-color: pink;
+    width:100%;
+    /* height:100%; */
+    min-height: 150px;
+}
+.container-2 .hero-section-2 .right-2 .box-4 .ri-device-line {
+    /* ikkada oka saari green color remove chey  then u can understand  how it(js icon) align to center*/
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    height:100px;
+    font-size:40px;
+    color: aliceblue;
+   
+
+}
+
+.container-2 .hero-section-2 .right-2 .box-4 h3 {
+    
+    margin-top:-30px;
+    text-align: center;
+    
+    
+}
+.container-3 .con-3-hero-section {
+    background-color: rgb(74, 3, 92);
+    display:flex;
+    flex-direction: column;
+    width:100%;
+    min-height:50%;
+    
+    
+}
+.container-3 .con-3-hero-section .left-3 {
+    width:100%;
+    height:50%;
+    
+    
+}
+.container-3 .con-3-hero-section .left-3 h1 {
+    /* background-color: rgb(20, 191, 191); */
+    padding-top:10px;
+    color:rgb(227, 213, 237);
+    font-size: 20px;
+
+}
+.container-3 .con-3-hero-section .left-3 h6 {
+    /* background-color: rgb(20, 191, 191); */
+   
+    color:rgb(205, 185, 228);
+}
+.container-3 .con-3-hero-section .left-3 img {
+    width:100%;
+    margin-left:-50px;
+    padding:0 10px;
+}
+.container-3 .con-3-hero-section .right-3 {
+    width:100%;
+    height:50%;
+    margin-top: -50px;
+    margin-left: -20px;
+   
+} 
+
+
+.container-3 .con-3-hero-section .right-3 .right-3-1 h2 {
+    font-size: 20px;
+    text-align:center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-3 .con-3-hero-section .right-3 .right-3-1 p {
+    padding-top: 5px;
+    margin-left:0;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:14px;
+    text-align: left;
+    
+}
+.container-3 .con-3-hero-section .right-3 .right-3-2 h2 {
+    font-size: 20px;
+    margin-top: -20px;
+    text-align:center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container-3 .con-3-hero-section .right-3 .right-3-2 p {
+    padding-top: 5px;
+    margin:0;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-align: left;
+    max-width:65ch;
+}
+
+
+
+
+}
