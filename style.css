@@ -247,7 +247,7 @@
     padding:20px 0;
 }
 
-@media screen and (max-width:400px) {
+@media screen and (max-width:768px) {
 html,body {
     width:100%;
     overflow-x:hidden;
